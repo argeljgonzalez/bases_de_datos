@@ -1,0 +1,22 @@
+{
+  "name": "poetas-api",
+  "version": "1.0.0",
+  "description": "Proyecto GraphQL con Apollo Server y MySQL para la base de datos poetas_db",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "apollo-server": "^3.13.0",
+    "dotenv": "^17.4.2",
+    "graphql": "^16.14.0",
+    "knex": "^3.2.10",
+    "mysql": "^2.18.1",
+    "mysql2": "^3.22.3"
+  }
+}
